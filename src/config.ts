@@ -4,6 +4,9 @@ export const WHATSAPP = '5511980414293';
 export const WHATSAPP_LABEL = '(11) 98041-4293';
 export const INSTAGRAM = 'shakez_aurora';
 
+// Crédito do desenvolvedor no rodapé
+export const DEV_INSTAGRAM = 'victin7_';
+
 export const BAIRROS = ['Jaraguá', 'Vila Aurora'] as const;
 export const PAGAMENTOS = ['Pix', 'Cartão', 'Dinheiro'] as const;
 

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { CartSheet } from './CartSheet';
-import { DESTAQUES, FILTROS, HISTORIA, INSTAGRAM, PRODUTOS, WHATSAPP, WHATSAPP_LABEL, brl } from './config';
+import { DESTAQUES, DEV_INSTAGRAM, FILTROS, HISTORIA, INSTAGRAM, PRODUTOS, WHATSAPP, WHATSAPP_LABEL, brl } from './config';
 import { useCart } from './useCart';
 import { useMotion } from './useMotion';
 
@@ -203,6 +203,14 @@ export default function App() {
           <a className="tap" href={`https://instagram.com/${INSTAGRAM}`} target="_blank" rel="noopener noreferrer">@{INSTAGRAM}</a>
         </div>
         <span className="mono hint" style={{ fontSize: 11 }}>ENTREGA: JARAGUÁ · VILA AURORA · SÃO PAULO, SP</span>
+        <a className="dev-credit tap" href={`https://instagram.com/${DEV_INSTAGRAM}`} target="_blank" rel="noopener noreferrer">
+          <span className="mono">DESENVOLVIDO POR</span>
+          <strong>Victin</strong>
+          <span className="dev-handle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" /></svg>
+            @Victin7_
+          </span>
+        </a>
       </footer>
 
       {cart.count > 0 && (

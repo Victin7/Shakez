@@ -125,6 +125,12 @@ button { font-family: var(--body); cursor: pointer; }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; max-width: 520px; }
 .footer-links a { text-decoration: none; flex: 1 1 160px; border: 1px solid var(--line-2); color: var(--text); padding: 14px; border-radius: 12px; font-weight: 700; font-size: 14px; }
 
+.dev-credit { margin-top: 18px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; padding: 10px 16px; border-radius: 999px; border: 1px solid #26262e; color: var(--dim); font-size: 13px; }
+.dev-credit .mono { font-size: 10px; }
+.dev-credit strong { color: var(--text); font-family: var(--display); font-weight: 800; font-size: 13px; }
+.dev-handle { display: inline-flex; align-items: center; gap: 5px; color: var(--gold); font-weight: 700; }
+.dev-credit:hover { border-color: var(--gold); }
+
 /* carrinho */
 .cart-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 12px 14px calc(18px + env(safe-area-inset-bottom)); background: #070708f2; border-top: 1px solid #1b1b21; display: flex; justify-content: center; }
 .cart-bar button { width: 100%; max-width: 520px; min-height: 58px; border: 0; border-radius: 16px; background: var(--gold); color: #070708; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font-weight: 700; font-size: 16px; box-shadow: 0 10px 30px #00000080; }
